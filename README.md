@@ -131,7 +131,7 @@ graph TD
 ---
 
 ## 👥 Team Members
-- **Parv Upadhyay** (Team Lead) - *Mobile Development & Backend Architecture*
+- **Parv Upadhyay** - *Mobile Development & Backend Architecture*
 - **Vanshika Goyal** - *AI Engine & Web Platform Development*
 - **Sankalp Gupta** - *AI Models & Knowledge Base Management*
 
